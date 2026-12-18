@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">TP3 - Retrofit API REST</string>
+    <string name="tab_users">Ex 1: Utilisateurs</string>
+    <string name="tab_create_post">Ex 2: Créer Article</string>
+    <string name="tab_delete_post">Ex 3: Supprimer</string>
+
+    <!-- Exercice 1 -->
+    <string name="error_loading_users">Impossible de charger la liste des utilisateurs.</string>
+    <string name="btn_retry">Réessayer</string>
+
+    <!-- Exercice 2 -->
+    <string name="title_create_post">Créer un nouvel article (POST)</string>
+    <string name="subtitle_create_post">Remplissez le formulaire ci-dessous pour envoyer un article à l\'API REST.</string>
+    <string name="hint_post_title">Titre de l\'article</string>
+    <string name="hint_post_body">Contenu de l\'article</string>
+    <string name="hint_user_id">ID Utilisateur (userId)</string>
+    <string name="btn_submit_post">Envoyer l\'article</string>
+    <string name="title_server_response">Résultat du serveur (POST) :</string>
+    <string name="error_empty_title">Veuillez saisir un titre</string>
+    <string name="error_empty_body">Veuillez saisir un contenu</string>
+
+    <!-- Exercice 3 -->
+    <string name="btn_delete">Supprimer</string>
+    <string name="error_loading_posts">Impossible de charger les articles.</string>
+    <string name="post_id_format">Article #%1$d</string>
+    <string name="user_username_format">&#64;%1$s</string>
+</resources>
